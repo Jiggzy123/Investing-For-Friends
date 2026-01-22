@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Investment Picks (For Friends)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      color: #2d3748;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 24px;
+    }
+    h1 {
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      color: #555;
+      margin-bottom: 6px;
+    }
+    .updated {
+      font-size: 0.85em;
+      color: #777;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    }
+    .ticker {
+      font-size: 1.3em;
+      font-weight: bold;
+    }
+    .label {
+      display: inline-block;
+      background: #edf2f7;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8em;
+      margin: 6px 6px 6px 0;
+      color: #4a5568;
+    }
+    .rules {
+      background: #ebf8ff;
+      border-left: 5px solid #3182ce;
+      padding: 16px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+    }
+    .portfolio {
+      background: #f0fff4;
+      border-left: 5px solid #38a169;
+      padding: 16px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+    }
+    .disclaimer {
+      font-size: 0.85em;
+      color: #666;
+      margin-top: 40px;
+      border-top: 1px solid #ddd;
+      padding-top: 16px;
+    }
+  </style>
+
+  <!-- Simple password protection -->
+  <script>
+    const password = "Lucki";
+    const entered = prompt("Enter password to view this page:");
+    if (entered !== password) {
+      document.body.innerHTML = "<h2 style='text-align:center;margin-top:50px;'>Access denied</h2>";
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>📊 My Investment Picks</h1>
+    <p class="subtitle">A simple list of stocks & ETFs I personally invest in.</p>
+    <p class="updated">Last updated: January 2026</p>
+
+    <div class="rules">
+      <strong>How to use this page:</strong>
+      <ul>
+        <li>This is what <strong>I personally own or like</strong></li>
+        <li>Best for <strong>long-term investing</strong> (think years)</li>
+        <li>You don’t need to buy everything here</li>
+        <li>ETFs are usually safer than individual stocks</li>
+      </ul>
+    </div>
+
+    <div class="portfolio">
+      <strong>Example Beginner Portfolio (Just an Example):</strong>
+      <ul>
+        <li>60% — Broad ETFs (VOO)</li>
+        <li>25% — Growth ETFs (QQQ)</li>
+        <li>15% — Individual stocks</li>
+      </ul>
+      <p style="margin-top:8px;">
+        This is just to show how someone *might* split things.
+        Everyone’s situation is different.
+      </p>
+    </div>
+
+    <h2>Stocks</h2>
+
+    <div class="card">
+      <div class="ticker">AAPL</div>
+      <span class="label">🟢 Lower Risk</span>
+      <span class="label">Large Cap</span>
+      <p>
+        Apple has a strong brand, loyal customers, and growing services revenue.
+        I like it as a steady, long-term stock.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="ticker">MSFT</div>
+      <span class="label">🟢 Lower Risk</span>
+      <span class="label">Tech</span>
+      <p>
+        Microsoft benefits from cloud computing, AI, and recurring revenue.
+        One of my core long-term holdings.
+      </p>
+    </div>
+
+    <h2>ETFs</h2>
+
+    <div class="card">
+      <div class="ticker">VOO</div>
+      <span class="label">🟢 Lower Risk</span>
+      <span class="label">S&P 500</span>
+      <p>
+        Gives exposure to 500 large U.S. companies.
+        Great “set it and forget it” option for beginners.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="ticker">QQQ</div>
+      <span class="label">🟡 Medium Risk</span>
+      <span class="label">Growth</span>
+      <p>
+        Tech-heavy ETF with higher growth potential and more volatility.
+        Better for long-term investors who can handle ups and downs.
+      </p>
+    </div>
+
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong><br />
+      This page is for educational purposes only and reflects my personal opinions.
+      I am not a financial advisor. Investing involves risk, including the loss of money.
+      Always do your own research or consult a licensed professional.
+    </div>
+  </div>
+</body>
+</html>
